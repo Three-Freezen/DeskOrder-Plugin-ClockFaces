@@ -40,7 +40,7 @@ It is pure data, executes no code, and takes effect immediately after enabling �
 
 Requires **DeskOrder 1.2.3 or newer**.
 
-1. Install from the plugin market (once listed), or open **Plugin Market → Import from file…** and choose `appearance-clockfaces-1.0.0.dopkg`.
+1. Install **Clock Faces · Classic Four** from the plugin market, or download `appearance-clockfaces-1.0.0.dopkg` from [Release v1.0.0](https://github.com/Three-Freezen/DeskOrder-Plugin-ClockFaces/releases/tag/v1.0.0) and use **Plugin Market → Import from file…**.
 2. Confirm the installation and **enable** the appearance pack.
 3. Right-click the clock → **Settings** → **Basic** section → **Analog face**.
 4. Pick a face. Each clock instance can use a different one.

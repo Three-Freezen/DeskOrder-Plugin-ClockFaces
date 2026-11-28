@@ -40,7 +40,7 @@ DeskOrder 内置指针时钟的四套面盘：**轨道 / 仪表 / 极光 / 留�
 
 要求 **DeskOrder 1.2.3 或更高版本**。
 
-1. 在插件市场安装本包（上架后可见），或打开 **插件市场 → 从本地导入…**，选择 `appearance-clockfaces-1.0.0.dopkg`。
+1. 在插件市场搜索「指针面盘 · 经典四式」安装，或直接下载 [Release v1.0.0](https://github.com/Three-Freezen/DeskOrder-Plugin-ClockFaces/releases/tag/v1.0.0) 里的 `appearance-clockfaces-1.0.0.dopkg`，再通过 **插件市场 → 从本地导入…** 安装。
 2. 确认安装并**启用**外观包。
 3. 右键时钟 → **设置** → 「基本」区块 → **指针样式**。
 4. 从下拉框选择任一面盘；每个时钟实例可以独立选择。
