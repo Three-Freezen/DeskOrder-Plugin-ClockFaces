@@ -18,7 +18,7 @@ It is pure data, executes no code, and takes effect immediately after enabling �
 
 ## Runtime screenshots
 
-> Captured from an actually running DeskOrder clock window (Windows 11, 125% DPI, DeskOrder 1.2.3). A matching dark blurred test wallpaper was placed behind the clock to make the faces easy to compare.
+> Captured from an actually running DeskOrder clock window (Windows 11, 125% DPI). A matching dark blurred test wallpaper was placed behind the clock to make the faces easy to compare.
 
 ### 01 Orbit
 
@@ -38,14 +38,16 @@ It is pure data, executes no code, and takes effect immediately after enabling �
 
 ## Installation
 
-Requires **DeskOrder 1.2.3 or newer**.
+Requires **DeskOrder 1.2.4 or newer** (1.2.4 is the first release that validates `payload.faces` for appearance packs).
 
-1. Install **Clock Faces · Classic Four** from the plugin market, or download `appearance-clockfaces-1.0.0.dopkg` from [Release v1.0.0](https://github.com/Three-Freezen/DeskOrder-Plugin-ClockFaces/releases/tag/v1.0.0) and use **Plugin Market → Import from file…**.
+1. Install **Clock Faces · Classic Four** from the plugin market, or download `appearance-clockfaces-1.0.1.dopkg` from [Release v1.0.1](https://github.com/Three-Freezen/DeskOrder-Plugin-ClockFaces/releases/tag/v1.0.1) and use **Plugin Market → Import from file…**.
 2. Confirm the installation and **enable** the appearance pack.
 3. Right-click the clock → **Settings** → **Basic** section → **Analog face**.
 4. Pick a face. Each clock instance can use a different one.
 
 **Back to the default:** the first item in the picker is always **Meridian (built-in)**. Select it to return to the built-in face; uninstalling the pack is not required.
+
+> If installation reports `payload must contain materials or presets`, the host is still DeskOrder 1.2.3 or older. Update DeskOrder to 1.2.4 first, then install the pack.
 
 ## Details
 
@@ -58,11 +60,11 @@ Requires **DeskOrder 1.2.3 or newer**.
 ## Package layout
 
 ```
-manifest/plugin.json      # kind=appearance, apiVersion=0, payload.faces
+plugin.json               # .dopkg root: kind=appearance, apiVersion=0, payload.faces
 faces/*.json              # four 220×220 vector faces
 previews/*.png            # 16:10 marketplace previews
-screenshots/*.png         # runtime screenshots used by this README
 icon.png
+README.md
 LICENSE
 ```
 
@@ -70,13 +72,14 @@ The face format is documented in the host repository at `plugin-community/PLUGIN
 
 ## Compatibility
 
-- DeskOrder **1.2.3+**, Windows 10/11.
+- DeskOrder **1.2.4+**, Windows 10/11.
 - Appearance-pack API: `apiVersion: 0`; declarative, no signature and no restart.
 - Compatible with existing material and preset appearance packs.
 
 ## Version
 
 - **1.0.0** — first release: Orbit, Instrument, Aurora and Void; normal window and circular tile.
+- **1.0.1** — compatibility fix: `minAppVersion` is now 1.2.4 (DeskOrder 1.2.3 and older have no `payload.faces` validation); repackaged and re-indexed, face content unchanged.
 
 ## License
 
